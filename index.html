@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.min.css">
+</head>
+<body>
+    <canvas id="graph" style="margin-bottom: 25px;"></canvas>
+
+    <hr>
+
+    <p style="margin: 0px;" id="resText">Resolution : 50</p>
+    <input type="range" name="Resolution" id="res" value="50" min = "10" max="100">
+
+    <select name="Functions" id="funcDDM">
+        <option value="linear">Linear</option>
+        <option value="parabola">Parabola</option>
+        <option value="sqRoot">Square root</option>
+        <option value="cubic">Cubic</option>
+    </select>
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
