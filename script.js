@@ -45,21 +45,6 @@ function update_graph(values)
     chart.update();
 }
 
-//#region Math Functions
-function Linear(x){
-    return x;
-}
-function Parabola(x){
-    return x**2;
-}
-function Cubic(x){
-    return x**3;
-}
-function SquareRoot(x){
-    return Math.sqrt(x);
-}
-//#endregion
-
 let grapthRes = 100;
 const resText = document.querySelector("#resText");
 const resSlider = document.querySelector("#res");
@@ -72,10 +57,10 @@ resSlider.addEventListener("input", function() {
 
 let func = Linear;
 const funcDict = {
-    "linear" : Linear,
-    "parabola" : Parabola,
-    "sqRoot" : SquareRoot,
-    "cubic" : Cubic
+    "linear" : (x) => x,
+    "parabola" : (x) => x ** 2,
+    "sqRoot" : (x) => Math.sqrt(x),
+    "cubic" : (x) => x ** 3
 }
 const funcDDM = document.querySelector("#funcDDM");
 funcDDM.addEventListener("change", function() {
