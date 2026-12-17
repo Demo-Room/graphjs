@@ -55,13 +55,14 @@ resSlider.addEventListener("input", function() {
     update_graph(getValues(grapthRes));
 })
 
-let func = Linear;
+let func = (x) => x;
 const funcDict = {
     "linear" : (x) => x,
     "parabola" : (x) => x ** 2,
     "sqRoot" : (x) => Math.sqrt(x),
     "cubic" : (x) => x ** 3
 }
+
 const funcDDM = document.querySelector("#funcDDM");
 funcDDM.addEventListener("change", function() {
     func = funcDict[funcDDM.value];
