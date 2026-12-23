@@ -6,21 +6,49 @@
     <title>Document</title>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.min.css">
+
+    <style>
+        body{
+            padding: 20px;
+        }
+    </style>
 </head>
 <body>
-    <canvas id="graph" style="margin-bottom: 25px;"></canvas>
+    <article>
+        <canvas id="graph"></canvas>
+    </article>
 
-    <hr>
+    <article>
+        <p style="margin-bottom: 5px;">Функція:</p>
+        <p id="funcText" style="margin-bottom: 0px;"></p>
+        <p id="funcValText" style="font-size: medium; margin-bottom: 0px" ></p>
+    </article>
 
-    <select name="Functions" id="funcDDM">
-        <option value="linear">Linear</option>
-        <option value="parabola">Parabola</option>
-        <option value="sqRoot">Square root</option>
-        <option value="cubic">Cubic</option>
-    </select>
+    <article>
+        <p style="margin: 0px;">Порядок</p>
+        <select name="orders" id="orderDropdown">
+            <option value="1">1</option>
+            <option value="2" selected>2</option>
+            <option value="3">3</option>
+        </select>
 
-    <p style="margin: 0px;" id="resText">Resolution : 50</p>
-    <input type="range" name="Resolution" id="res" value="50" min = "10" max="100">
+        <article style="padding-left: 0; padding-right: 0;">
+            <p style="margin: 0px;">a</p>
+            <input value="-1" type="text" name="a" id="aInput">
+
+            <p style="margin: 0px;">b</p>
+            <input value="-2" type="text" name="d" id="bInput">
+
+            <p style="margin: 0px;" id="cText">c</p>
+            <input value="3" type="text" name="c" id="cInput">
+
+            <p style="margin: 0px;" id="dText">d</p>
+            <input value="0" type="text" name="d" id="dInput">
+        </article>
+
+        <p style="margin: 0px;" id="resText">Resolution : 100</p>
+        <input type="range" name="Resolution" id="res" value="50" min = "10" max="500">
+    </article> 
     
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script type="module" src="./script.js"></script>
